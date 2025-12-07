@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .demo{
+            border:15px solid yellow;
+            position:relative;
+        }
+        img{
+            height:200px;
+            width: 400px;
+        }
+      
+        .button{
+            position: absolute;
+            right: 20%;
+            border:none;
+            background-color: aqua;
+            color:blue;
+            cursor: pointer;
+            transition: all 15px;
+            padding: 10px 15px;
+            opacity:0;
+        }
+        .demo p:hover + .button{
+            opacity:1;
+            background-color:chartreuse;
+        }
+
+    </style>
+</head>
+<body>
+   <div class="demo" >
+    <img src="./123.jpg">
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Assumenda molestiae praesentium soluta asperiores provident earum pariatur dolore similique, harum sapiente temporibus dolores quisquam alias perferendis placeat, accusantium quia expedita fugiat?
+    Assumenda dignissimos cum minus quidem eligendi perspiciatis quod maxime officiis sequi magnam, non incidunt recusandae? Nihil libero commodi ipsam. Asperiores laborum tenetur rem quis fugiat dicta, dignissimos assumenda porro placeat!
+    Reiciendis veritatis impedit nostrum nobis except adipisci veniam libero. Quam officiis ducimus ullam deleniti.</p>
+   </div>
+   <button class="button"></button>
+</body>
+</html>

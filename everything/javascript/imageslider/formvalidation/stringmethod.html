@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const str_value="welcome to blackhawk to attend js class"
+        // to count the length of the string use length
+        document.write(`length of above string is${str_value.length}<br>`)
+
+        // to find the position of any string in a sentence use indexOf
+        document.write(`the position of 'to' is ${str_value.indexOf('to')}<br>`)
+
+// to find the position of last occurance of a repeted string use lastIndexOf
+document.write(`the position of last 'to' is ${str_value.lastIndexOf ('to')}<br>`)
+
+// to change string to upper case use toupperCase
+document.write(`${str_value.toUpperCase()}<br>`)
+
+// to change string to lower case use toLowerCase
+document.write(`${str_value.toLowerCase()}<br>`)
+ 
+// replace specific word with another word use replace 
+document.write(`${str_value.replace('js','Reactjs')}<br>`)
+
+// to change repeted word use replaceAll function 
+document.write(`${str_value.replaceAll('to','the')}<br>`)
+
+// replece function using regular expression to solve case sensitive string  (we can use capital or small both letter)
+document.write(`${str_value.replace(/blackhawk/i,'academy')}`)
+    </script>
+</body>
+</html>

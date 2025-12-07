@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>image zoom</title>
+    <style>
+        .container{
+            height: 300px;
+            width: 500px;
+            border:5px solid red;
+            overflow:hidden;
+          
+        }
+      img{
+            height: 100%;
+            width: 100%;
+            transition:all 1s;
+        }
+        .container:hover img{
+transform:scale(1.5)
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+       
+<img src="./image/tiger.jpg" alt="enter please"/>
+    </div>
+</body>
+</html>

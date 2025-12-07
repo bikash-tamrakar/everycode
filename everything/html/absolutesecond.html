@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>absolute SECONT</title>
+    <style>
+        .container{
+            height: 300px;
+            width: 500px;
+            border:10px solid greenyellow ;
+            margin: auto;
+            position:relative;
+        }
+        img{
+            height: 100%;
+            width: 100%;
+        }
+        .right{
+            background-color: blue;
+            color:white;
+            padding:15px 10px;
+            border-radius:100px;
+            position: absolute;
+            bottom: 40%;
+           right:0px;
+
+        }
+        .left{
+            background-color: red;
+            color:white;
+            padding:15px 10px;
+            border-radius:100px;
+            position: absolute;
+            bottom:40%;
+            left:0px;
+
+        }
+    </style>
+</head>
+<body>
+   <div class="container" >
+    <img src="./image/tiger.jpg">
+    <button class="right">r</button>
+    <button class="left">l</button>
+   </div>
+</body>
+</html>

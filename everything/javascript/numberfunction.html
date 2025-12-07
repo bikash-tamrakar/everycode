@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>number -function/method</title>
+</head>
+<body>
+    <script>
+const a=15.34356
+// toFixed() this method is used for to show how many number printed after decimal points
+document.write(`${a.toFixed(3)}<br>`)
+
+// toPrecision() is used for how many number to be printed whole 
+document.write(`${a.toPrecision(5)}<br>`)
+
+
+// to convert  string number to number
+// number()
+// parseInt() example=100 ,11,123,etc 
+// parseFloat() example 2.3 3.222
+
+const b="15"
+document.write(typeof(b));
+document.write(`<br>`);
+let c=Number(b);
+document.write(typeof(c));
+document.write(`<br>`);
+// document.write(c);
+let e="hello";
+let f=Number(e);
+document.write(typeof(f));
+document.write(`<br>`);
+document.write(f)
+document.write(`<br>`);
+document.write(c);
+// NaN= not a number
+    </script>
+</body>
+</html>

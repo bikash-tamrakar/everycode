@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>local storage</title>
+</head>
+<body>
+    <script>
+        // localStorage.setItem("std","hello students");
+        // let k="aaa";
+        // let v="hello ";
+        // localStorage.setItem(k,v);
+        // let val=localStorage.getItem("std");
+        // console.log(val);
+        // document.write(val);
+// object value(collection of key and value)
+// json->javascript object notation
+        let detail={
+          "firstname":"Ishwor",
+"lastname":"gautam",
+"subject":["html","css","js"]
+        } 
+        let obj_to_string=JSON.stringify(detail)
+       
+        localStorage.setItem("student",obj_to_string);
+    </script>
+</body>
+</html>

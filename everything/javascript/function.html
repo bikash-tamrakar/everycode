@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    // define function
+    function test(){
+        document.write("this is function")
+
+    }
+    // calling function
+    test ()
+    document.write("<br>")
+    // define arrow function
+    const demo=()=>{
+        document.write("i am arrow function")
+    }
+    demo()
+    document.write("<br>")
+    // function without parameter with return type
+
+function some(){
+    let a=4,b=30,c;
+    c=a+b;
+    return c;
+}
+
+let x=some()
+document.write(`total is ${x}`)
+
+
+document.write("<br>")
+
+
+
+const addition=()=>{
+   let a=4,b=30,c;
+    c=a+b;
+    return c; 
+}
+ let y=addition()
+document.write(`total is ${y}<br>`)  
+
+
+
+// function with parameter without return type
+// old style
+
+function sumcal(x,y){
+    let z=x+y;
+    document.write(`total is ${z}<br> `)
+
+}
+
+// calling function
+let d=8
+let e=9
+sumcal(d,e)
+
+// arrow function
+
+const total=(a,b)=>{
+  let m=a+b;
+  document.write(`total is ${m}<br>`)
+}
+
+let t=12
+let p=20
+total(t,p)
+
+// FINCTION WITH PARAMETER WITH RETURN TYPE
+// old method
+
+function testy(l,b){
+    let a=l+b;
+    return a;
+}
+
+let g=30
+let h=40
+let f=testy(g,h);
+document.write(`total is ${f}<br>`)
+
+// new method
+ const xyz=(s,v)=>{
+    let k=s+v;
+    return k;
+ }
+
+ let o=12
+ let i=30
+ let dd=xyz(o,i)
+ document.write(`total is ${dd}` )
+
+   </script> 
+</body>
+</html>

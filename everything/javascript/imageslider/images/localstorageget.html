@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>local storage get</title>
+</head>
+<body>
+  <h1>local storage get</h1>  
+  <script>
+    let localdata=localStorage.getItem("student")
+    console.log(localdata)
+    const string_to_obj=JSON.parse(localdata)
+    console.log(string_to_obj)
+    document.write(string_to_obj.firstname)
+    
+       document.write(string_to_obj.lastname)
+  </script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event</title>
+<style>
+.practic{
+    height:50px;
+    background-color: aqua;
+    width: 100px;
+}
+.rrr{
+    background-color: green;
+    height: 200px;
+    width: 200px;
+}
+</style>
+
+</head>
+<body>
+   <h3>events of javascript</h3> 
+   <p>onclick,onsubmit,onchange,onload,onmouseover,onmouseout,ondbclick,onkeyup,onkeydown,onkeypress,onmousemove</p>
+
+   <button onclick="demo() ">click hare
+
+   </button>
+<p id="test"></p>
+<div class="practic" onclick="clickme()">
+click hare
+
+</div >
+
+<div id="www">
+
+
+</div>
+
+<input type="text" id="data" onkeyup="showdata()">
+<div id="result">
+
+</div>
+
+<div class="rrr" id="ppp" onmouseover="changecolour()" onmouseout="samecolour()">
+
+</div>
+
+
+<script>
+    const demo=()=>{
+        // console.log("button is clicked")
+        // document.write(`button is clicked`)
+document.getElementById("test").innerHTML="button is clicked"
+
+    }
+
+
+const clickme=()=>{   
+document.getElementById("www").innerHTML="button is clicked"
+}
+const showdata=()=>{
+
+// console.log("hello")
+const inputdata=document.getElementById("data").value
+// console.log(inputdata)
+document.getElementById('result').innerHTML=inputdata
+
+}
+
+
+const changecolour=()=>{
+ document.getElementById("ppp").style.backgroundColor="red"
+
+}
+const samecolour=()=>{
+  document.getElementById("ppp").style.background="green"
+}
+
+
+</script>
+
+
+
+</body>
+</html>
